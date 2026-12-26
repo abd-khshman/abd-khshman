@@ -6,7 +6,7 @@ Computer Engineering graduate from The University of Jordan. I build full-stack 
 
 📍 Amman, Jordan. Open to on-site, hybrid or remote roles in Jordan and the Gulf.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/abdelrhman-khshman)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abdelrhman-khshman)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelrhman.khshman@gmail.com)
 
 ## 🚀 Featured Project: Dental Clinic AI System
